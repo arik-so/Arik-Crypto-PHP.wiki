@@ -33,5 +33,13 @@ $encryptedBlob = AES::encryptAndBase64($message, $key, $iv); // 3UrPdia76Lk9KC+5
 $decrypted = AES::decryptBase64($encryptedBlob, $key, $iv); // Hello World!
 ```
 
+### Key Derivation
+Occasionally, you need to use some textual input, like a password, to use as a key. However, as the input can be of arbitrary length, in order to bring it to 256 bits, we apply a sha256 hash and encode it in base64.
+
+```php
+$arbitraryText = 'correcthorsebatterystaple';
+$derivedKey = AES::deriveKey($arbitraryText); // y+a+smR5tWjl8VtQIXxsg8DuBR3E5SK5hA2OKR1qr0Y=
+```
+
 ## RSA
 ## ECC
