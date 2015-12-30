@@ -12,7 +12,11 @@ composer install
 # Usage
 
 ## AES
-AES is an algorithm for symmetric encryption. This library uses AES-256 in CBC mode.
+AES is an algorithm for symmetric encryption. This library uses AES-256 in CBC mode. In order to use it in your file, you should include the namespace.
+
+```php
+use ArikCrypto\AES;
+```
 
 ### Key Generation
 AES-256 requires the keys to be 256 bits (32 bytes). CBC mode also requires an initialization vector which should be 128 bits (16 bytes). This library returns and takes both encoded in base64.
