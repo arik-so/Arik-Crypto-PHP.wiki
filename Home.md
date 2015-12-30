@@ -47,3 +47,4 @@ $derivedKey = AES::deriveKey($arbitraryText); // y+a+smR5tWjl8VtQIXxsg8DuBR3E5SK
 
 ## RSA
 ## ECC
+Elliptic curve cryptography is asymmetric, and it allows both encryption and signing operations. This particular library only has the ECDSA part (Elliptic Curve Digital Signing Algorithm), in a manner that is compatible with Bitcoin to facilitate standardized formats.
